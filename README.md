@@ -26,7 +26,7 @@ Dynamic workspace pinning for Hyprland 0.55+.
 ### hyprpm
 
 ```sh
-hyprpm add <repo-url>
+hyprpm add https://github.com/jookwang-park/hyprpin.git 
 hyprpm enable hyprpin
 hyprpm reload
 ```
