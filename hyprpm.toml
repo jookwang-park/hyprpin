@@ -1,0 +1,12 @@
+[repository]
+name = "hyprpin"
+authors = ["Joo-Kwang Park"]
+
+[hyprpin]
+description = "Dynamically pin matching windows to workspaces"
+authors = ["Joo-Kwang Park"]
+output = "hyprpin.so"
+build = [
+    "make all",
+]
+since_hyprland = 7290 # 0.55.0

@@ -1,0 +1,6 @@
+*.so
+*.o
+build/
+.cache/
+tests/test_core
+.test-state/
